@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Educational Website</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- 1. Top Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">EduSite</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 2. Hero Section -->
+  <section class="text-center p-5 bg-light">
+    <h1 class="display-4">Start Learning Today!</h1>
+    <p class="lead">Join thousands of learners and explore new skills.</p>
+    <a href="#" class="btn btn-primary btn-lg">Browse Courses</a>
+  </section>
+
+  <!-- 3. Course Categories -->
+  <section class="container text-center my-5">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="p-3 border bg-white">
+          <img src="https://via.placeholder.com/50" alt="">
+          <h4>Programming</h4>
+          <p>Learn coding in multiple languages.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-3 border bg-white">
+          <img src="https://via.placeholder.com/50" alt="">
+          <h4>Design</h4>
+          <p>Master design tools and principles.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-3 border bg-white">
+          <img src="https://via.placeholder.com/50" alt="">
+          <h4>Marketing</h4>
+          <p>Boost your digital marketing skills.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Featured Courses -->
+  <section class="container my-5">
+    <h2 class="mb-4 text-center">Featured Courses</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://via.placeholder.com/300x150" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Web Development</h5>
+            <p class="card-text">Instructor: John Doe</p>
+            <a href="#" class="btn btn-success">Enroll</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://via.placeholder.com/300x150" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">UI/UX Design</h5>
+            <p class="card-text">Instructor: Jane Smith</p>
+            <a href="#" class="btn btn-success">Enroll</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Student Feedbacks -->
+  <section class="container my-5">
+    <h2 class="mb-4 text-center">Student Feedback</h2>
+    <div id="feedbackCarousel" class="carousel slide">
+      <div class="carousel-inner text-center">
+        <div class="carousel-item active">
+          <img src="https://via.placeholder.com/80" class="rounded-circle mb-3">
+          <h5>Ahmed Ali</h5>
+          <p>"This website helped me start my programming career!"</p>
+        </div>
+        <div class="carousel-item">
+          <img src="https://via.placeholder.com/80" class="rounded-circle mb-3">
+          <h5>Sara Mohamed</h5>
+          <p>"Amazing instructors and clear lessons."</p>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#feedbackCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#feedbackCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- 6. FAQ Section -->
+  <section class="container my-5">
+    <h2 class="mb-4 text-center">FAQ</h2>
+    <div class="accordion" id="faqAccordion">
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#q1">What courses are
+            offered?</button>
+        </h2>
+        <div id="q1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">We offer courses in programming, design, business, and more.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q2">How do I
+            enroll?</button>
+        </h2>
+        <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">Click the Enroll button on any course card to start learning.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Footer -->
+  <footer class="bg-dark text-white p-4 mt-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <h5>About</h5>
+          <p>EduSite is an online platform for learners worldwide.</p>
+        </div>
+        <div class="col-md-4">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-white">Home</a></li>
+            <li><a href="#" class="text-white">Courses</a></li>
+            <li><a href="#" class="text-white">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5>Contact</h5>
+          <p>Email: info@edusite.com</p>
+          <p>Phone: +20 100 000 0000</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
